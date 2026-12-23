@@ -1,7 +1,7 @@
 def final_price(amount: int) -> int:
-    """Return the discounted price in whole rubles, rounded down."""
+    """Рассчитать сумму со скидкой и округлить вниз до целого рубля."""
     if amount <= 0:
-        raise ValueError("Order amount must be positive")
+        raise ValueError("Сумма заказа должна быть положительной")
     if amount >= 5000:
         return amount * 95 // 100
     return amount
